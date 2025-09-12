@@ -1,0 +1,29 @@
+package org.platzi.play.util;
+
+import java.util.Scanner;
+
+public class ScannerUtils {
+    public static final Scanner SCANNER = new Scanner(System.in);
+
+    public static String capturarTexto( String mensaje){
+        System.out.println(mensaje + ": ");
+        return SCANNER.nextLine();
+    }
+
+    public static int capturarEntero( String mensaje){
+        System.out.println(mensaje + ": ");
+        int dato = SCANNER.nextInt();
+        SCANNER.nextLine(); // Limpiar el buffer
+        return dato;
+    }
+
+
+    public static double capturarDecimal( String mensaje){
+        System.out.println(mensaje + ": ");
+        double dato = SCANNER.nextDouble();
+        SCANNER.nextLine(); // Limpiar el buffer
+        return dato;
+    }
+
+
+}
